@@ -1,0 +1,137 @@
+.experience-section {
+  position: relative;
+  z-index: 2;
+}
+
+.timeline {
+  max-width: 900px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 24px;
+  height: 100%;
+  width: 2px;
+  background: var(--glass-border);
+}
+
+.timeline-item {
+  position: relative;
+  padding: 2.5rem;
+  margin-left: 60px;
+  margin-bottom: 2rem;
+  transition: transform 0.3s ease;
+}
+
+.timeline-item:hover {
+  transform: translateX(10px);
+  border-color: rgba(59, 130, 246, 0.3);
+}
+
+.timeline-icon {
+  position: absolute;
+  top: 2.5rem;
+  left: -60px;
+  width: 50px;
+  height: 50px;
+  background: var(--bg-secondary);
+  border: 2px solid var(--accent);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--accent);
+  transform: translateX(-50%);
+  z-index: 1;
+  box-shadow: 0 0 15px rgba(59, 130, 246, 0.3);
+}
+
+.timeline-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.job-title {
+  font-size: 1.5rem;
+  color: var(--text-primary);
+  margin-bottom: 0.3rem;
+}
+
+.company-name {
+  font-size: 1.1rem;
+  color: var(--accent-light);
+  font-family: var(--font-main);
+  font-weight: 500;
+}
+
+.job-date {
+  background: rgba(59, 130, 246, 0.15);
+  color: var(--accent-light);
+  padding: 0.4rem 1rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+}
+
+.job-description {
+  list-style: none;
+}
+
+.job-description li {
+  color: var(--text-secondary);
+  font-size: 1.05rem;
+  margin-bottom: 1rem;
+  position: relative;
+  padding-left: 1.5rem;
+  line-height: 1.7;
+}
+
+.job-description li::before {
+  content: '▹';
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: var(--accent);
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.job-description strong {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .timeline::before {
+    left: 20px;
+  }
+  
+  .timeline-item {
+    margin-left: 50px;
+    padding: 1.5rem;
+  }
+  
+  .timeline-icon {
+    left: -50px;
+    width: 40px;
+    height: 40px;
+  }
+  
+  .timeline-icon svg {
+    width: 18px;
+    height: 18px;
+  }
+  
+  .timeline-header {
+    flex-direction: column;
+  }
+}
